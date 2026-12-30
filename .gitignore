@@ -1,0 +1,11 @@
+# Built files go on the Releases page.
+*.dll
+*.lib
+*.exp
+*.pdb
+*.o
+
+# Local output
+supoka.json
+supoka.json.tmp
+*.log
